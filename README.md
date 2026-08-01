@@ -23,7 +23,7 @@ That meant an early decision: what happens to a growth-rate calculation when the
 A few things came out of the analysis that I didn't expect going in:
 
 - **Isiolo (17.9%) and Lamu (16.3%)** are Kenya's fastest-growing counties by this measure between 2019 and 2023 both relatively small, historically overlooked counties, not the major urban centers I'd have guessed.
-- **Rift Valley holds the largest population share nationally**, at roughly 27% — a reflection of how many counties fall within that region rather than any single dominant county.
+- **Rift Valley holds the largest population share nationally**, at roughly 27% a reflection of how many counties fall within that region rather than any single dominant county.
 - **Nairobi remains the most populous single county** by a wide margin, but its growth rate is no longer the fastest the growth story has shifted toward smaller counties.
 
 ## What I'd do differently
