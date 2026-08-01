@@ -23,4 +23,15 @@ That meant an early decision: what happens to a growth-rate calculation when the
 A few things came out of the analysis that I didn't expect going in:
 
 - **Isiolo (17.9%) and Lamu (16.3%)** are Kenya's fastest-growing counties by this measure between 2019 and 2023 — both relatively small, historically overlooked counties, not the major urban centers I'd have guessed.
-- **Rift Valley holds the largest population share nationally**, at roughly 27% — a reflection of how many counties fall within that region rather than any
+- **Rift Valley holds the largest population share nationally**, at roughly 27% — a reflection of how many counties fall within that region rather than any single dominant county.
+- **Nairobi remains the most populous single county** by a wide margin, but its growth rate is no longer the fastest — the growth story has shifted toward smaller counties.
+
+## What I'd do differently
+
+If I extended this, I'd want to pull in sub-county level data rather than stopping at county level — national growth stories often hide very different pictures once you zoom in further. I'd also want to cross-reference population growth against infrastructure or service-delivery data (health facility counts, for example) to see whether growth and service capacity are actually moving together — which is closer to the kind of question I'd expect in an actual monitoring & evaluation or research role.
+
+## Why this matters for the kind of work I do
+
+This project is a small version of the same judgment call I make in my day-to-day work as a Data Auditor: when a number is missing, the wrong move is to guess or ignore it — the right move is to flag it clearly so whoever uses the data next knows exactly what they're looking at.
+
+**[View the full workbook →](https://github.com/felixomondi538-alt/kenya-county-population-analysis)**
